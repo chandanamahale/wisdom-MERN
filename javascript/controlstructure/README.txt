@@ -1,0 +1,1 @@
+Open ControlStructure in VS Code. Open any Exercise folder and open index.html in a browser or with Live Server. Each folder has independent HTML, CSS and JavaScript. Exercises 3 and 15 use browser prompts to demonstrate the required loops. No Node.js installation needed.
